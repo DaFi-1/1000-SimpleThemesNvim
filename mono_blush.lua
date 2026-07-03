@@ -1,0 +1,35 @@
+vim.cmd("highlight clear")
+if vim.fn.exists("syntax_on") == 1 then vim.cmd("syntax reset") end
+vim.o.termguicolors = true
+vim.g.colors_name = "bolinhax_mono_blush"
+local function hi(group, opts) vim.api.nvim_set_hl(0, group, opts) end
+local bg = "#181014" local fg = "#c8a8b0"
+local red = "#b86878" local green = "#a88088" local yellow = "#b89098"
+local blue = "#987078" local magenta = "#a07880" local cyan = "#886068"
+local white = "#d8b8c0" local bright_black = "#503840"
+hi("Normal", { fg = fg, bg = bg })
+hi("Identifier", { fg = fg })
+hi("Underlined", { fg = cyan, underline = true })
+hi("SpecialKey", { fg = bright_black })
+hi("EndOfBuffer", { fg = bg })
+hi("NonText", { fg = bright_black })
+hi("Directory", { fg = blue })
+hi("Statement", { fg = yellow })
+hi("Operator", { fg = yellow })
+hi("PreProc", { fg = blue })
+hi("Comment", { fg = bright_black, italic = true })
+hi("Constant", { fg = magenta })
+hi("String", { fg = green })
+hi("Number", { fg = magenta })
+hi("Type", { fg = cyan })
+hi("Keyword", { fg = red })
+hi("Special", { fg = white })
+hi("Function", { fg = blue })
+hi("LineNr", { fg = bright_black })
+hi("CursorLine", { bg = "#140d11" })
+hi("CursorLineNr", { fg = cyan, bold = true })
+hi("Visual", { bg = "#100b0e" })
+hi("StatusLine", { fg = bg, bg = "#a07880" })
+hi("StatusLineNC", { fg = fg, bg = "#0e090c" })
+hi("Pmenu", { fg = fg, bg = "#0e090c" })
+hi("PmenuSel", { fg = bg, bg = "#a07880" })
